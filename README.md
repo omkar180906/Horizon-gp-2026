@@ -1,5 +1,5 @@
 
-View your app in AI Studio: https://ai.studio/apps/7c6c4079-4a01-4a68-b7d1-6fcd21487a4f
+View app in AI Studio: https://ai.studio/apps/7c6c4079-4a01-4a68-b7d1-6fcd21487a4f
 
 ## Run Locally
 
